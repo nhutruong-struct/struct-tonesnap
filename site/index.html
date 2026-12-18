@@ -14,8 +14,8 @@
       content="Select text in any app, click the icon or press a hotkey, and get it back in the tone you need."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://nhutruong-struct.github.io/struct-tonesnap/" />
-    <meta property="og:image" content="https://nhutruong-struct.github.io/struct-tonesnap/icon.png" />
+    <meta property="og:url" content="https://nhutruong-struct.github.io/tonesnap/" />
+    <meta property="og:image" content="https://nhutruong-struct.github.io/tonesnap/icon.png" />
     <meta name="theme-color" content="#4f5fe8" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
@@ -47,7 +47,7 @@
             </svg>
             Sponsor
           </a>
-          <a class="btn btn-small" href="https://github.com/nhutruong-struct/struct-tonesnap">GitHub</a>
+          <a class="btn btn-small" href="https://github.com/nhutruong-struct/tonesnap">GitHub</a>
         </nav>
       </div>
     </header>
@@ -67,18 +67,18 @@
             <div class="cta">
               <a
                 class="btn btn-primary"
-                href="https://github.com/nhutruong-struct/struct-tonesnap/releases/latest"
+                href="https://github.com/nhutruong-struct/tonesnap/releases/latest"
                 data-download
                 >Download for Windows</a
               >
               <a
                 class="btn btn-primary"
-                href="https://github.com/nhutruong-struct/struct-tonesnap/releases/latest"
+                href="https://github.com/nhutruong-struct/tonesnap/releases/latest"
                 data-download-mac
                 >Download for Mac</a
               >
               <a class="btn" href="#start">Get started</a>
-              <a class="btn" href="https://github.com/nhutruong-struct/struct-tonesnap">View on GitHub</a>
+              <a class="btn" href="https://github.com/nhutruong-struct/tonesnap">View on GitHub</a>
             </div>
             <p class="note">Built for people who write English at work, especially Vietnamese speakers.</p>
           </div>
@@ -256,20 +256,20 @@
             <li>
               <h3>Install</h3>
               <p>
-                <a href="https://github.com/nhutruong-struct/struct-tonesnap/releases/latest" data-download
+                <a href="https://github.com/nhutruong-struct/tonesnap/releases/latest" data-download
                   >Download the installer</a
                 >
                 (<code>x64-setup.exe</code>) and run it. It is not code-signed yet, so your browser and SmartScreen ask
                 first: keep the file (<em>… → Keep → Show more → Keep anyway</em>), then choose
                 <em>More info → Run anyway</em>. The other files on the
-                <a href="https://github.com/nhutruong-struct/struct-tonesnap/releases/latest">releases page</a> are for
+                <a href="https://github.com/nhutruong-struct/tonesnap/releases/latest">releases page</a> are for
                 updates, checksums and managed deployment.
               </p>
             </li>
             <li>
               <h3>On a Mac</h3>
               <p>
-                <a href="https://github.com/nhutruong-struct/struct-tonesnap/releases/latest" data-download-mac
+                <a href="https://github.com/nhutruong-struct/tonesnap/releases/latest" data-download-mac
                   >Download the disk image</a
                 >
                 (<code>aarch64.dmg</code>, for Apple Silicon and macOS 14 or later), drag ToneSnap to Applications and
@@ -301,14 +301,14 @@
             Needs <a href="https://rustup.rs/">Rust</a> (MSVC) with Visual Studio Build Tools,
             <a href="https://nodejs.org/">Node.js</a> 20+ and <a href="https://pnpm.io/">pnpm</a>.
           </p>
-          <pre><code>git clone https://github.com/nhutruong-struct/struct-tonesnap.git
-cd struct-tonesnap
+          <pre><code>git clone https://github.com/nhutruong-struct/tonesnap.git
+cd tonesnap
 pnpm install
 pwsh -File dev.ps1</code></pre>
           <p class="note uninstall-note">
             To uninstall, quit ToneSnap from the tray, then remove it in Settings → Apps → Installed apps. Tick “Delete
             the application data” to also remove your settings and API keys.
-            <a href="https://github.com/nhutruong-struct/struct-tonesnap#uninstall">What may stay behind</a>
+            <a href="https://github.com/nhutruong-struct/tonesnap#uninstall">What may stay behind</a>
           </p>
         </div>
       </section>
@@ -321,18 +321,15 @@ pwsh -File dev.ps1</code></pre>
             tell us how it works in the apps you use.
           </p>
           <div class="grid grid-3">
-            <a class="link-card" href="https://github.com/nhutruong-struct/struct-tonesnap/discussions">
+            <a class="link-card" href="https://github.com/nhutruong-struct/tonesnap/discussions">
               <h3>Discussions →</h3>
               <p>Ask questions, share ideas and show how you use ToneSnap. English or Vietnamese.</p>
             </a>
-            <a class="link-card" href="https://github.com/nhutruong-struct/struct-tonesnap/issues/new/choose">
+            <a class="link-card" href="https://github.com/nhutruong-struct/tonesnap/issues/new/choose">
               <h3>Report an issue →</h3>
               <p>Bugs, feature requests and app compatibility reports.</p>
             </a>
-            <a
-              class="link-card"
-              href="https://github.com/nhutruong-struct/struct-tonesnap/blob/develop/CONTRIBUTING.md"
-            >
+            <a class="link-card" href="https://github.com/nhutruong-struct/tonesnap/blob/develop/CONTRIBUTING.md">
               <h3>Contribute code →</h3>
               <p>Read the guide, pick a <em>good first issue</em> and open a pull request.</p>
             </a>
@@ -345,9 +342,9 @@ pwsh -File dev.ps1</code></pre>
       <div class="wrap footer-inner">
         <span>© 2026 Nhu Truong and ToneSnap contributors · MIT License</span>
         <span>
-          <a href="https://github.com/nhutruong-struct/struct-tonesnap">GitHub</a> ·
-          <a href="https://github.com/nhutruong-struct/struct-tonesnap/blob/develop/docs/PLAN.md">Roadmap</a> ·
-          <a href="https://github.com/nhutruong-struct/struct-tonesnap/blob/develop/SECURITY.md">Security</a> ·
+          <a href="https://github.com/nhutruong-struct/tonesnap">GitHub</a> ·
+          <a href="https://github.com/nhutruong-struct/tonesnap/blob/develop/docs/PLAN.md">Roadmap</a> ·
+          <a href="https://github.com/nhutruong-struct/tonesnap/blob/develop/SECURITY.md">Security</a> ·
           <a href="https://github.com/sponsors/nhutruong-struct">Sponsor</a>
         </span>
       </div>

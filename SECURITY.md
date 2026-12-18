@@ -13,7 +13,7 @@ only the latest release on `master` is supported.
 **Please do not report security problems in public issues, discussions or pull requests.**
 
 Report them privately through GitHub:
-[**Report a vulnerability**](https://github.com/nhutruong-struct/struct-tonesnap/security/advisories/new)
+[**Report a vulnerability**](https://github.com/nhutruong-struct/tonesnap/security/advisories/new)
 (Security tab → *Report a vulnerability*).
 
 Please include:
@@ -48,20 +48,23 @@ reach a release unnoticed:
 - **Dependabot** alerts report vulnerable dependencies and security updates propose fixes. Other dependency
   updates are made by hand when needed. All of them go through the same review.
 - **Release tags** (`v*`) can be created only by maintainers and by the release workflow.
-- **[OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/nhutruong-struct/struct-tonesnap)**
+- **[OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/nhutruong-struct/tonesnap)**
   checks these practices weekly.
 
 ### Verifying a download
 
 Only download ToneSnap from the
-[Releases page](https://github.com/nhutruong-struct/struct-tonesnap/releases) of this repository. Installers
+[Releases page](https://github.com/nhutruong-struct/tonesnap/releases) of this repository. Installers
 will be built by GitHub Actions from a commit on `master`, never on a personal machine, and published
 with a [build provenance attestation](https://docs.github.com/en/actions/security-for-github-actions/using-artifact-attestations).
 Once releases exist, you can check that an installer was built from this repository:
 
 ```bash
-gh attestation verify ToneSnap_x.y.z_x64-setup.exe --repo nhutruong-struct/struct-tonesnap
+gh attestation verify ToneSnap_x.y.z_x64-setup.exe --repo nhutruong-struct/tonesnap
 ```
+
+Installers of v1.2.0 and earlier were built while the repository was named `struct-tonesnap`; for those, pass
+`--repo nhutruong-struct/struct-tonesnap`.
 
 ## Scope
 

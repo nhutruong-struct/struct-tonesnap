@@ -4,11 +4,11 @@
 > 1.0.0 has no updater, so its users install the next version by hand once.
 > **Source:** `src-tauri/src/update.rs`, `tray.rs`, `commands.rs` (`update_info`, `check_for_updates`, `install_update`), `src-tauri/tauri.conf.json` (`plugins.updater`), `src/settings/sections/UpdatesSection.tsx`, `.github/workflows/release.yml`, `scripts/release/updater-manifest.mjs`, `scripts/release/sign-macos.sh`.
 
-ToneSnap installs new versions from the GitHub releases of `nhutruong-struct/struct-tonesnap` with the official Tauri updater plugin, driven from Rust (no JavaScript API and no capability).
+ToneSnap installs new versions from the GitHub releases of `nhutruong-struct/tonesnap` with the official Tauri updater plugin, driven from Rust (no JavaScript API and no capability).
 
 ## Where updates come from
 
-- **UPD-01** The app reads `https://github.com/nhutruong-struct/struct-tonesnap/releases/latest/download/latest.json`. The manifest names the new version and, per installer kind, the installer's URL and its minisign signature. GitHub serves the files from its asset hosts (`objects.githubusercontent.com`, `release-assets.githubusercontent.com`) after a redirect.
+- **UPD-01** The app reads `https://github.com/nhutruong-struct/tonesnap/releases/latest/download/latest.json`. The manifest names the new version and, per installer kind, the installer's URL and its minisign signature. GitHub serves the files from its asset hosts (`objects.githubusercontent.com`, `release-assets.githubusercontent.com`) after a redirect.
 - **UPD-02** A request carries only what the URL and headers say: the app's version and platform. It never carries user text, settings or keys ([privacy.md](privacy.md) PRV-04). It uses the operating system's TLS stack and proxy settings, like the provider requests (PRV-03).
 - **UPD-03** An installer is installed only when its signature verifies against the public key built into the app (`plugins.updater.pubkey`), and only when the signature itself names the announced version (`requireSignedVersion`), so a forged manifest cannot pair a high version number with an older genuine installer. Only a version newer than the running one counts as an update.
 - **UPD-04** Each release publishes `ToneSnap_v<version>_x64-setup.exe` (NSIS), `ToneSnap_v<version>_x64_en-US.msi`, `SHA256SUMS.txt` and `latest.json` (which carries the signatures; the `.sig` files stay in the workflow). An app installed with the MSI updates with the MSI (`windows-x86_64-msi`); every other install updates with the NSIS installer (`windows-x86_64-nsis`, `windows-x86_64`).

@@ -12,16 +12,16 @@ By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 | You want to… | Do this |
 |---|---|
-| Ask a question or get help | Open a thread in [Discussions → Q&A](https://github.com/nhutruong-struct/struct-tonesnap/discussions/categories/q-a) |
-| Suggest an idea | Start in [Discussions → Ideas](https://github.com/nhutruong-struct/struct-tonesnap/discussions/categories/ideas); it becomes an issue once it is agreed on |
-| Report a bug | Open a [bug report](https://github.com/nhutruong-struct/struct-tonesnap/issues/new?template=bug_report.yml) |
-| Tell us how ToneSnap works in an app you use | Open an [app compatibility report](https://github.com/nhutruong-struct/struct-tonesnap/issues/new?template=app_compatibility.yml) |
+| Ask a question or get help | Open a thread in [Discussions → Q&A](https://github.com/nhutruong-struct/tonesnap/discussions/categories/q-a) |
+| Suggest an idea | Start in [Discussions → Ideas](https://github.com/nhutruong-struct/tonesnap/discussions/categories/ideas); it becomes an issue once it is agreed on |
+| Report a bug | Open a [bug report](https://github.com/nhutruong-struct/tonesnap/issues/new?template=bug_report.yml) |
+| Tell us how ToneSnap works in an app you use | Open an [app compatibility report](https://github.com/nhutruong-struct/tonesnap/issues/new?template=app_compatibility.yml) |
 | Report a security problem | Follow [SECURITY.md](SECURITY.md). **Never** in a public issue |
 | Fix a bug or build a feature | Read the rest of this page |
 
 Good places to start: issues labelled
-[`good first issue`](https://github.com/nhutruong-struct/struct-tonesnap/labels/good%20first%20issue) and
-[`help wanted`](https://github.com/nhutruong-struct/struct-tonesnap/labels/help%20wanted).
+[`good first issue`](https://github.com/nhutruong-struct/tonesnap/labels/good%20first%20issue) and
+[`help wanted`](https://github.com/nhutruong-struct/tonesnap/labels/help%20wanted).
 
 ## Before you write code
 
@@ -51,11 +51,11 @@ goes through a pull request that passes CI and gets a review.
 1. **Fork** the repository and clone your fork.
 
    ```bash
-   git clone https://github.com/<your-name>/struct-tonesnap.git
+   git clone https://github.com/<your-name>/tonesnap.git
    ```
 
    ```bash
-   git remote add upstream https://github.com/nhutruong-struct/struct-tonesnap.git
+   git remote add upstream https://github.com/nhutruong-struct/tonesnap.git
    ```
 
 2. **Create a branch** from the latest `develop`.
