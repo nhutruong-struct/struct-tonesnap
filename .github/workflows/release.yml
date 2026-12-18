@@ -375,6 +375,6 @@ jobs:
           if [ "$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq '.isDraft' 2>/dev/null)" = "true" ]; then
             gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --yes
           fi
-          gh release create "$TAG" release/*.exe release/*.msi release/*.dmg release/*.app.tar.gz release/SHA256SUMS.txt release/latest.json --repo "$GITHUB_REPOSITORY" --title "ToneSnap ${TAG}" \
+          gh release create "$TAG" release/*.exe release/*.msi release/*.dmg release/*.app.tar.gz release/SHA256SUMS.txt release/latest.json --repo "$GITHUB_REPOSITORY" --title "${TAG}" \
             --notes-file notes.md --target "$GITHUB_SHA" --draft
           GH_TOKEN="${APP_TOKEN}" gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false --latest

@@ -103,7 +103,7 @@ There are no hotfix branches yet: fixes land in `develop` and ship with the next
    `src-tauri/tauri.conf.json` (let cargo update `Cargo.lock`), move the `Unreleased` entries of
    `CHANGELOG.md` into a `## [vX.Y.Z] - date` section, update `docs/PLAN.md`, and merge it into `develop` as usual.
    A version is always written as its tag, with the `v`: the changelog headings and links, the PR title, the
-   release title (`ToneSnap vX.Y.Z`) and the announcement. The `harness` gate fails on a changelog version
+   release title (`vX.Y.Z`) and the announcement. The `harness` gate fails on a changelog version
    without it.
 2. Bring the README and the website up to date with the release. Read `README.md` and `site/index.html`
    against the new `CHANGELOG.md` section: features, supported platforms, tones, languages, the mock popup,
@@ -125,7 +125,7 @@ There are no hotfix branches yet: fixes land in `develop` and ship with the next
    gate, `scripts/harness/release-pr.mjs`). When it is green, merge it with **Create a merge commit**.
 5. The merge starts `.github/workflows/release.yml` on `master`. There is no tag to push: the workflow reads
    the version from `src-tauri/tauri.conf.json`, checks that `CHANGELOG.md` has a `## [vX.Y.Z]` section, builds the
-   installers, attests their provenance and publishes the release `vX.Y.Z`, titled `ToneSnap vX.Y.Z`, with that section as notes, which
+   installers, attests their provenance and publishes the release `vX.Y.Z`, titled with the tag alone, with that section as notes, which
    creates the tag on the merge commit. The notes end with a **Contributors** list: the GitHub accounts that
    authored a commit since the previous release, bots excluded. A merge into `master` whose version already has a release (the version
    was not bumped) builds nothing and says so in the run's summary.
