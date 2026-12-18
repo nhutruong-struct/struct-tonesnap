@@ -9,7 +9,7 @@ argument-hint: "[version, e.g. 1.2.0]"
 The steps of [docs/MAINTAINING.md → Releasing](../../../docs/MAINTAINING.md#releasing), done with `gh`. Merging the
 release PR publishes the release, and CI's `check` fails on that PR until its body, from
 `.github/PULL_REQUEST_TEMPLATE/release.md`, has every box ticked and no placeholder left (`release-pr` gate in
-`scripts/harness/release-pr.mjs`). Repository: `nhutruong-struct/struct-tonesnap`.
+`scripts/harness/release-pr.mjs`). Repository: `nhutruong-struct/tonesnap`.
 
 Everything that leaves this machine needs the user's yes, one action at a time: pushing, opening a PR, closing or
 commenting on an issue, editing the project, posting a discussion. Show the exact text first. Never merge.
@@ -37,7 +37,7 @@ commenting on an issue, editing the project, posting a discussion. Show the exac
    option ids for `gh project item-edit`), and look for **Done** items whose issue is still open.
 6. **Announcement.** Draft the Discussions post, titled "ToneSnap vx.y.z is released" like the earlier ones in
    Announcements: two or three sentences on what is new, the download link
-   (`https://github.com/nhutruong-struct/struct-tonesnap/releases/tag/vx.y.z`) and who updates by themselves. It goes
+   (`https://github.com/nhutruong-struct/tonesnap/releases/tag/vx.y.z`) and who updates by themselves. It goes
    into the PR body; it is posted only after the release is published (step 8).
 7. **Release PR.** With the user's yes, open it from `develop` into `master`:
    `gh pr create --base master --head develop --title "Release vx.y.z" --template release.md`, then fill the body

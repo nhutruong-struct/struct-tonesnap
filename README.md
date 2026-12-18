@@ -6,13 +6,13 @@
 
 **Select text in any app, press a hotkey, and get it back in the tone you need.**
 
-[Website](https://nhutruong-struct.github.io/struct-tonesnap/) · [Discussions](https://github.com/nhutruong-struct/struct-tonesnap/discussions) · [Roadmap](docs/PLAN.md) · [Contributing](CONTRIBUTING.md)
+[Website](https://nhutruong-struct.github.io/tonesnap/) · [Discussions](https://github.com/nhutruong-struct/tonesnap/discussions) · [Roadmap](docs/PLAN.md) · [Contributing](CONTRIBUTING.md)
 
-[![CI](https://github.com/nhutruong-struct/struct-tonesnap/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/nhutruong-struct/struct-tonesnap/actions/workflows/ci.yml)
+[![CI](https://github.com/nhutruong-struct/tonesnap/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/nhutruong-struct/tonesnap/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4.svg)](#status)
-[![Discussions](https://img.shields.io/github/discussions/nhutruong-struct/struct-tonesnap)](https://github.com/nhutruong-struct/struct-tonesnap/discussions)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/nhutruong-struct/struct-tonesnap/badge)](https://scorecard.dev/viewer/?uri=github.com/nhutruong-struct/struct-tonesnap)
+[![Discussions](https://img.shields.io/github/discussions/nhutruong-struct/tonesnap)](https://github.com/nhutruong-struct/tonesnap/discussions)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/nhutruong-struct/tonesnap/badge)](https://scorecard.dev/viewer/?uri=github.com/nhutruong-struct/tonesnap)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-db61a2.svg)](https://github.com/sponsors/nhutruong-struct)
 
@@ -24,11 +24,11 @@ floating icon next to the selection (or press `Ctrl+Alt+E`), and a popup suggest
 different tone, in the language you choose. **Apply** pastes the version you pick back in place of the selection.
 
 <p align="center">
-  <a href="https://nhutruong-struct.github.io/struct-tonesnap/#demo">
+  <a href="https://nhutruong-struct.github.io/tonesnap/#demo">
     <img src="site/media/tonesnap-intro-poster.jpg" alt="ToneSnap popup suggesting three versions of a sentence. Click to watch the 80-second intro." width="720">
   </a>
   <br>
-  <a href="https://nhutruong-struct.github.io/struct-tonesnap/#demo">Watch the 80-second intro</a>
+  <a href="https://nhutruong-struct.github.io/tonesnap/#demo">Watch the 80-second intro</a>
 </p>
 
 ## Features
@@ -51,14 +51,14 @@ different tone, in the language you choose. **Apply** pastes the version you pic
 ## Status
 
 ToneSnap runs on **Windows 10/11**. **macOS 14 or later (Apple Silicon)** is supported too: the releases carry a signed and notarized `ToneSnap_vx.y.z_aarch64.dmg` (see [Run on a Mac](#run-on-a-mac)). On Windows, download `ToneSnap_vx.y.z_x64-setup.exe` from the
-[latest release](https://github.com/nhutruong-struct/struct-tonesnap/releases/latest) (or use the
-**Download for Windows** button on the [website](https://nhutruong-struct.github.io/struct-tonesnap/)), or build it from source
+[latest release](https://github.com/nhutruong-struct/tonesnap/releases/latest) (or use the
+**Download for Windows** button on the [website](https://nhutruong-struct.github.io/tonesnap/)), or build it from source
 as described below. The installers are not code-signed yet, so Windows SmartScreen asks for confirmation the
 first time (**More info → Run anyway**). See the [changelog](CHANGELOG.md) for what is in each version.
 
 ## Getting started
 
-To just use ToneSnap, run the installer from the [latest release](https://github.com/nhutruong-struct/struct-tonesnap/releases/latest)
+To just use ToneSnap, run the installer from the [latest release](https://github.com/nhutruong-struct/tonesnap/releases/latest)
 and go to [Choose an AI provider](#choose-an-ai-provider). The rest of this section is for building from source.
 
 ### Requirements
@@ -97,7 +97,7 @@ pnpm install
 ToneSnap lives in the menu bar. Its **Settings** window opens at first start with a **Permissions** section: allow
 **Accessibility** (reads the selected text, presses ⌘C and ⌘V) and, optionally, **Screen Recording** (on-device OCR
 context). Keys are kept in the Keychain. When started from a terminal or an editor, macOS grants the permission to
-that program, not to ToneSnap. To install a release instead, open the `.dmg` from the [latest release](https://github.com/nhutruong-struct/struct-tonesnap/releases/latest) and drag ToneSnap to Applications; ToneSnap updates itself like on Windows. `pnpm tauri build --bundles app` makes an unsigned app.
+that program, not to ToneSnap. To install a release instead, open the `.dmg` from the [latest release](https://github.com/nhutruong-struct/tonesnap/releases/latest) and drag ToneSnap to Applications; ToneSnap updates itself like on Windows. `pnpm tauri build --bundles app` makes an unsigned app.
 
 ### Build an installer
 
@@ -191,8 +191,8 @@ Contributions are welcome: bug reports, compatibility reports for the apps you u
 and code. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first; it explains the branch model, the checks every
 pull request must pass, and the project rules (privacy above all).
 
-- Questions and ideas: [GitHub Discussions](https://github.com/nhutruong-struct/struct-tonesnap/discussions)
-- Bugs and feature requests: [Issues](https://github.com/nhutruong-struct/struct-tonesnap/issues/new/choose)
+- Questions and ideas: [GitHub Discussions](https://github.com/nhutruong-struct/tonesnap/discussions)
+- Bugs and feature requests: [Issues](https://github.com/nhutruong-struct/tonesnap/issues/new/choose)
 - Security problems: see [SECURITY.md](SECURITY.md); please do not open a public issue.
 
 Everyone taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).

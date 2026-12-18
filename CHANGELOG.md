@@ -6,6 +6,13 @@ All notable changes to ToneSnap are listed here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The repository is now `nhutruong-struct/tonesnap` (it was `nhutruong-struct/struct-tonesnap`). Old GitHub links and
+  the update check of installed versions keep working through GitHub's redirect. The website moved to
+  <https://nhutruong-struct.github.io/tonesnap/>; its old address no longer works. To check an installer of v1.2.0 or
+  earlier with `gh attestation verify`, keep the old name in `--repo`, as shown under each of those versions.
+
 ## [v1.2.1] - 2026-10-23
 
 ### Install
@@ -23,7 +30,7 @@ Applications. It is signed and notarized.
 You can check that a file was built by this repository's GitHub Actions from this tag:
 
 ```
-gh attestation verify ToneSnap_v1.2.1_x64-setup.exe --repo nhutruong-struct/struct-tonesnap
+gh attestation verify ToneSnap_v1.2.1_x64-setup.exe --repo nhutruong-struct/tonesnap
 ```
 
 and compare its SHA-256 with `SHA256SUMS.txt`.
@@ -262,17 +269,17 @@ and compare its SHA-256 with `SHA256SUMS.txt`.
 - Windows only; macOS is planned.
 - The installers are not code-signed (see above), and there is no auto-update yet: watch the repository's
   releases to hear about new versions.
-- Several apps in the [compatibility table](https://github.com/nhutruong-struct/struct-tonesnap/blob/develop/docs/PLAN.md#compatibility-table-filled-during-phase-0)
+- Several apps in the [compatibility table](https://github.com/nhutruong-struct/tonesnap/blob/develop/docs/PLAN.md#compatibility-table-filled-during-phase-0)
   are not verified yet (Word, Outlook, Teams, PDF readers). Reports are welcome:
-  [app compatibility report](https://github.com/nhutruong-struct/struct-tonesnap/issues/new?template=app_compatibility.yml).
+  [app compatibility report](https://github.com/nhutruong-struct/tonesnap/issues/new?template=app_compatibility.yml).
 - Free tiers have daily limits, and the provider may use what you send to improve its products.
 
-[Unreleased]: https://github.com/nhutruong-struct/struct-tonesnap/compare/v1.2.1...develop
-[v1.2.1]: https://github.com/nhutruong-struct/struct-tonesnap/compare/v1.2.0...v1.2.1
-[v1.2.0]: https://github.com/nhutruong-struct/struct-tonesnap/compare/v1.1.4...v1.2.0
-[v1.1.4]: https://github.com/nhutruong-struct/struct-tonesnap/compare/v1.1.3...v1.1.4
-[v1.1.3]: https://github.com/nhutruong-struct/struct-tonesnap/compare/v1.1.2...v1.1.3
-[v1.1.2]: https://github.com/nhutruong-struct/struct-tonesnap/compare/v1.1.1...v1.1.2
-[v1.1.1]: https://github.com/nhutruong-struct/struct-tonesnap/compare/v1.1.0...v1.1.1
-[v1.1.0]: https://github.com/nhutruong-struct/struct-tonesnap/compare/v1.0.0...v1.1.0
-[v1.0.0]: https://github.com/nhutruong-struct/struct-tonesnap/releases/tag/v1.0.0
+[Unreleased]: https://github.com/nhutruong-struct/tonesnap/compare/v1.2.1...develop
+[v1.2.1]: https://github.com/nhutruong-struct/tonesnap/compare/v1.2.0...v1.2.1
+[v1.2.0]: https://github.com/nhutruong-struct/tonesnap/compare/v1.1.4...v1.2.0
+[v1.1.4]: https://github.com/nhutruong-struct/tonesnap/compare/v1.1.3...v1.1.4
+[v1.1.3]: https://github.com/nhutruong-struct/tonesnap/compare/v1.1.2...v1.1.3
+[v1.1.2]: https://github.com/nhutruong-struct/tonesnap/compare/v1.1.1...v1.1.2
+[v1.1.1]: https://github.com/nhutruong-struct/tonesnap/compare/v1.1.0...v1.1.1
+[v1.1.0]: https://github.com/nhutruong-struct/tonesnap/compare/v1.0.0...v1.1.0
+[v1.0.0]: https://github.com/nhutruong-struct/tonesnap/releases/tag/v1.0.0

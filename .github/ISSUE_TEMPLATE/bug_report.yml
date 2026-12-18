@@ -8,7 +8,7 @@ body:
         Thanks for taking the time to report a bug. You can write in English or Vietnamese.
 
         **Privacy:** never paste an API key, and remove private text from screenshots and logs.
-        Security problems go through [SECURITY.md](https://github.com/nhutruong-struct/struct-tonesnap/blob/develop/SECURITY.md), not here.
+        Security problems go through [SECURITY.md](https://github.com/nhutruong-struct/tonesnap/blob/develop/SECURITY.md), not here.
   - type: textarea
     id: what-happened
     attributes:

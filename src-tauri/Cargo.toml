@@ -4,7 +4,7 @@ version = "1.2.1"
 description = "Select English text anywhere and get better phrasings in the tone you need"
 authors = ["Nhu Truong"]
 license = "MIT"
-repository = "https://github.com/nhutruong-struct/struct-tonesnap"
+repository = "https://github.com/nhutruong-struct/tonesnap"
 edition = "2021"
 # An app, never published to crates.io.
 publish = false

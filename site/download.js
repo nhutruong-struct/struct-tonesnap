@@ -1,7 +1,7 @@
 // Points the download buttons straight at the latest installer (Windows) or disk image (Mac), so a visitor
 // gets the file in one click instead of choosing among the release's assets. The buttons keep their link to the releases page as a
 // fallback for when this script does not run or GitHub's API is unreachable or rate limited.
-const LATEST_RELEASE = "https://api.github.com/repos/nhutruong-struct/struct-tonesnap/releases/latest";
+const LATEST_RELEASE = "https://api.github.com/repos/nhutruong-struct/tonesnap/releases/latest";
 
 async function latestAssetUrls() {
   const response = await fetch(LATEST_RELEASE, { headers: { Accept: "application/vnd.github+json" } });
